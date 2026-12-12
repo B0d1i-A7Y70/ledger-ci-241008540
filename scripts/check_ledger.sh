@@ -1,6 +1,4 @@
 #!/usr/bin/env bash
-# check_ledger.sh - 5-phase CI quality gate for the payment ledger repository
-# Usage: ./scripts/check_ledger.sh   (run from the repository root)
 
 cd "$(dirname "$0")/.." || { echo "ERROR: cannot enter repository root" >&2; exit 1; }
 
