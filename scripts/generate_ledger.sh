@@ -1,6 +1,4 @@
 #!/usr/bin/env bash
-# generate_ledger.sh - builds the Markdown audit report for a directory of CSV batches
-# Usage: ./scripts/generate_ledger.sh [target_dir]   (default: batches)
 
 target_dir="${1:-batches}"
 maintainer_id="241008540"
